@@ -1,0 +1,43 @@
+<!-- ¿Por qué index.html? -->
+<!--
+El archivo index.html es el punto de entrada principal para una aplicación web. 
+Es el archivo que los navegadores buscan por defecto cuando se accede a un directorio en un servidor web.
+Al nombrar el archivo como index.html, se asegura que los usuarios puedan acceder a la aplicación simplemente ingresando la URL del directorio sin necesidad de especificar el nombre del archivo.
+Además, index.html es un estándar ampliamente reconocido en el desarrollo web, lo que facilita la comprensión y el mantenimiento del proyecto por parte de otros desarrolladores.
+-->
+
+<!-- ¿por qué el doctype? -->
+<!--
+El doctype (declaración de tipo de documento) es una declaración que se coloca al principio de un documento HTML para indicar al navegador qué versión de HTML se está utilizando.
+En este caso, se está utilizando el doctype HTML5, que es la versión más reciente y ampliamente soportada de HTML.
+El doctype es importante porque ayuda a los navegadores a renderizar la página correctamente y a evitar problemas de compatibilidad. Sin un doctype, los navegadores pueden entrar en un modo de compatibilidad que puede causar que la página se muestre de manera incorrecta o que algunas características no funcionen como se espera.
+Además, el doctype también es importante para la validación del código HTML, ya que permite a los desarrolladores asegurarse de que su código cumple con los estándares y mejores prácticas de HTML.
+-->
+<!DOCTYPE html>
+
+<!-- arrancar el documento con HTML como elemento raíz -->
+<!-- un atributo es un valor que se asigna a un elemento HTML para modificar su comportamiento o apariencia -->
+<html lang="es">
+
+<head>
+    <!-- el head es la sección del documento donde se incluyen metadatos, enlaces a hojas de estilo, scripts y otros recursos que no se muestran directamente en la página -->
+    <meta charset="UTF-8">
+    <!-- el meta charset especifica la codificación de caracteres utilizada en el documento, lo que es importante para garantizar que los caracteres especiales se muestren correctamente -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- el meta viewport es crucial para el diseño responsivo, ya que controla cómo se muestra la página en dispositivos móviles -->
+    <title>Mi Aplicación Web</title>
+    <!-- el título es lo que aparece en la pestaña del navegador y es importante para la identificación de la página -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- el enlace a la hoja de estilos permite separar la presentación del contenido, lo que facilita
+el mantenimiento y la organización del código -->
+</head>
+
+<body>
+    <!-- el body es la sección del documento donde se incluye el contenido visible de la página, como texto, imágenes, enlaces, etc. -->
+    <h1>Bienvenido a Mi Aplicación Web</h1>
+    <p>Esta es una aplicación web básica creada con HTML.</p>
+    <script src="app.js"></script>
+    <!-- el script es donde se incluyen los archivos JavaScript que añaden interactividad y funcionalidad a la página -->
+</body>
+
+</html>
