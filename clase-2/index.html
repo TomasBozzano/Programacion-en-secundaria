@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Semantica, Estudiantes">
+    <meta name="description" content="Sitio web de estudiantes con contenido semántico">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Semantica en HTML</title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <h1>Estudiantes</h1>
+
+            <!-- Redirecciones a contenido dentro de nuestro sitio -->
+            <a href="#home">Home</a>
+            <a href="#about">Acerca de mí</a>
+            <a href="#contact">Contacto</a>
+
+            <!-- Redirección a una página fuera de nuestro sitio -->
+
+            <a href="https://www.google.com" rel="noreferrer" target="_blank">Google</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2> Bienvenidos a mi sitio</h2>
+
+        <section id="home">
+
+            <header>
+                <h3>¿Quién soy?</h3>
+            </header>
+
+            <p>Mi nombre es
+                <strong>Juan Perez</strong>
+                , soy un <strong>desarrollador de software</strong>
+                con más de 5 años de experiencia. Me dedico a realizar software a medida
+            </p>
+
+            <a download href="/archivos/CV - Bozzano Tomas.pdf">CV</a>
+
+            <img src="/images/vscode.svg" alt="Imagen de visual studio code representando la herramienta que utilizo"
+                title="Visual studio code">
+
+
+        </section>
+
+        <section id="about">
+
+            <header>
+                <h3> Acerca de mí</h3>
+
+                <p>En esta sección, hablaremos de nosotros donde podremos foco a lo que nos gusta hacer.</p>
+
+                <article>
+                    <header>
+                        <h3>
+                            CODE
+                        </h3>
+                    </header>
+
+                    <p>Cosas que
+                        <strong>
+                            me gustan
+                        </strong>
+                        hacer
+                    </p>
+
+
+                    <ul>
+                        <li>Jugar video juegos</li>
+                        <li>Programar</li>
+                        <li>Leer libros</li>
+                        <li>Viajar</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <header>
+                        <h3>REPEAT</h3>
+                    </header>
+
+                    <ol start="10" type="A">
+                        <li value="7">Jugar videojuegos</li>
+                        <li>Leer libros</li>
+                        <li>Viajar</li>
+                        <li>Programar</li>
+                    </ol>
+
+                </article>
+            </header>
+
+        </section>
+
+        <section id="contact">
+
+            <form action="/index.html" method="post">
+
+                <h2>Formulario de contacto</h2>
+                <fieldset>
+                    <legend title="formualario">Formulario</legend>
+                    <div>
+                        <label>Nombre: <input type="text" required></label>
+                    </div>
+
+                    <div>
+                        <label for="dni">DNI:</label>
+                        <input id="dni" type="number" required>
+                    </div>
+
+
+                    <button type="submit">Enviar formulario</button>
+
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <small> &copy; Derechos reservados de Estudiantes</small>
+    </footer>
+
+</body>
+
+</html>

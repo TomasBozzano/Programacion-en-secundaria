@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colegio San Martín — Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="contenedor">
+      <a href="index.html" class="navbar__logo">Colegio San Martín</a>
+      <nav>
+        <ul class="navbar__menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="materias.html">Materias</a></li>
+          <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <section class="encabezado-pagina">
+      <div class="contenedor">
+        <p class="encabezado-pagina__etiqueta">Estamos acá para ayudarte</p>
+        <h1 class="encabezado-pagina__titulo">Contacto</h1>
+      </div>
+    </section>
+
+    <!-- CONTENIDO DE CONTACTO -->
+    <section class="contacto-contenido">
+      <div class="contenedor">
+        <div class="contacto__flex">
+
+          <!-- Información de contacto -->
+          <aside class="info-contacto">
+
+            <div class="dato-contacto">
+              <p class="dato-contacto__etiqueta">Dirección</p>
+              <p class="dato-contacto__valor">Av. Belgrano 1420</p>
+              <p class="dato-contacto__subtexto">Caballito, Buenos Aires C1093</p>
+            </div>
+
+            <div class="dato-contacto">
+              <p class="dato-contacto__etiqueta">Teléfono</p>
+              <p class="dato-contacto__valor">(011) 4321-5678</p>
+              <p class="dato-contacto__subtexto">Lun–Vie, 8:00 a 17:00 hs</p>
+            </div>
+
+            <div class="dato-contacto">
+              <p class="dato-contacto__etiqueta">Correo electrónico</p>
+              <p class="dato-contacto__valor">info@colegiosanmartin.edu.ar</p>
+              <p class="dato-contacto__subtexto">Respondemos en 24–48 hs hábiles</p>
+            </div>
+
+            <div class="dato-contacto">
+              <p class="dato-contacto__etiqueta">Horario de atención</p>
+              <table class="tabla-horarios">
+                <tbody>
+                  <tr>
+                    <td>Lunes a viernes</td>
+                    <td>8:00 – 17:00</td>
+                  </tr>
+                  <tr>
+                    <td>Sábados</td>
+                    <td>9:00 – 12:00</td>
+                  </tr>
+                  <tr>
+                    <td>Domingos</td>
+                    <td>Cerrado</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+          </aside>
+
+          <!-- Formulario de contacto -->
+          <div>
+            <form class="formulario" action="#" method="post">
+
+              <div class="formulario__fila">
+                <div class="campo">
+                  <label for="nombre">Nombre completo</label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="María García"
+                    required
+                  >
+                </div>
+                <div class="campo">
+                  <label for="email">Correo electrónico</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="maria@email.com"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="motivo">Motivo de consulta</label>
+                <select id="motivo" name="motivo" required>
+                  <option value="">Seleccioná una opción...</option>
+                  <option value="inscripcion">Inscripción</option>
+                  <option value="academico">Consulta académica</option>
+                  <option value="administrativo">Trámite administrativo</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  placeholder="Escribí tu consulta acá..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-azul">Enviar mensaje</button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__flex">
+        <div>
+          <p class="footer__titulo">Colegio San Martín</p>
+          <p class="footer__texto">
+            Formando ciudadanos críticos y comprometidos desde 1978.
+          </p>
+        </div>
+        <div>
+          <p class="footer__subtitulo">Navegación</p>
+          <ul class="footer__lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="materias.html">Materias</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__subtitulo">Datos de contacto</p>
+          <ul class="footer__lista">
+            <li>Av. Belgrano 1420, Buenos Aires</li>
+            <li>info@colegiosanmartin.edu.ar</li>
+            <li>(011) 4321-5678</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <p>© 2026 Colegio San Martín. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
